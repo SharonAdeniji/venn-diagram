@@ -1,0 +1,41 @@
+#f1{
+    margin-left: 250px;
+}
+.f2{
+    border: thinsolid white;
+    height: 300px;
+    width: 300px;
+    border-radius: 200px;
+    background-color: blue;
+    opacity: 0.7;
+    /* background-blend-mode: screen; */
+    mix-blend-mode: screen;
+}
+.f3{
+    border: thin solid white;
+    height: 300px;
+    width: 300px;
+    border-radius: 200px;
+    margin: 0px 0px 700px;
+    background-color: red;
+    position: relative;
+    left: 250px;
+    top: 20px;
+    bottom: 500px;
+    opacity: 0.9;
+    /* background-blend-mode: screen; */
+    mix-blend-mode: screen;
+}
+.f4{
+    border: thin solid white;
+    height: 300px;
+    width: 300px;
+    border-radius: 200px;
+    background-color: green;
+    position: relative;
+    top: 170px;
+    right: 130px;
+    opacity: 0.9;
+    /* background-blend-mode: screen; */
+    mix-blend-mode: screen;
+}
